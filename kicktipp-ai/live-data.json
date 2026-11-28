@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "11. Spieltag",
-  "updated": "28.11.2026 13:53",
+  "updated": "28.11.2026 21:52",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,196 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Union Berlin",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        1,
-        0
-      ],
-      "confidence": 71,
-      "bank": false,
-      "surprise": {},
-      "form": "1. FSV Mainz 05: 0.63 Pkt/Spiel, 1.62:2.74 Tore; 1. FC Union Berlin: 0.70 Pkt/Spiel, 0.63:2.36 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.94,
-        "away_xg": 1.0,
-        "home_win": 59.2,
-        "draw": 21.8,
-        "away_win": 19.0,
-        "kicktipp_ev": 1.391
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 3.1,
-        "rain": 0.0,
-        "wind": 10.0
-      }
-    },
-    {
-      "home": "Hamburger SV",
-      "away": "FC Bayern München",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        1,
-        2
-      ],
-      "confidence": 69,
-      "bank": false,
-      "surprise": {},
-      "form": "Hamburger SV: 1.41 Pkt/Spiel, 1.23:2.13 Tore; FC Bayern München: 2.16 Pkt/Spiel, 2.89:1.15 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.31,
-        "away_xg": 2.1,
-        "home_win": 23.5,
-        "draw": 21.0,
-        "away_win": 55.6,
-        "kicktipp_ev": 1.303
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 1.0,
-        "rain": 0.0,
-        "wind": 16.3
-      }
-    },
-    {
-      "home": "1. FC Köln",
-      "away": "SV 07 Elversberg",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        1,
-        0
-      ],
-      "confidence": 64,
-      "bank": false,
-      "surprise": {},
-      "form": "1. FC Köln: 0.84 Pkt/Spiel, 0.86:1.12 Tore; SV 07 Elversberg: 0.87 Pkt/Spiel, 1.28:1.77 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.2,
-        "away_xg": 0.98,
-        "home_win": 41.1,
-        "draw": 29.1,
-        "away_win": 29.8,
-        "kicktipp_ev": 1.095
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 3.4,
-        "rain": 0.0,
-        "wind": 16.6
-      }
-    },
-    {
-      "home": "SC Paderborn 07",
-      "away": "FC Schalke 04",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        1,
-        0
-      ],
-      "confidence": 63,
-      "bank": false,
-      "surprise": {},
-      "form": "SC Paderborn 07: 1.08 Pkt/Spiel, 0.95:1.80 Tore; FC Schalke 04: 0.65 Pkt/Spiel, 0.52:1.01 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.03,
-        "away_xg": 0.89,
-        "home_win": 37.7,
-        "draw": 31.5,
-        "away_win": 30.7,
-        "kicktipp_ev": 1.055
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 1.4,
-        "rain": 0.0,
-        "wind": 16.4
-      }
-    },
-    {
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "kickoff": "Sat 18:30",
-      "prediction": [
-        1,
-        0
-      ],
-      "confidence": 65,
-      "bank": false,
-      "surprise": {},
-      "form": "VfB Stuttgart: 1.38 Pkt/Spiel, 1.28:1.05 Tore; Eintracht Frankfurt: 1.80 Pkt/Spiel, 1.47:1.48 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.48,
-        "away_xg": 1.15,
-        "home_win": 44.8,
-        "draw": 25.8,
-        "away_win": 29.4,
-        "kicktipp_ev": 1.11
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 1.1,
-        "rain": 0.0,
-        "wind": 8.5
-      }
-    },
     {
       "home": "SC Freiburg",
       "away": "RB Leipzig",
@@ -756,7 +566,7 @@
         "wind": 11.5
       }
     },
-    "updatedUtc": "2026-11-28T12:53:54.158036+00:00",
+    "updatedUtc": "2026-11-28T20:52:24.563216+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

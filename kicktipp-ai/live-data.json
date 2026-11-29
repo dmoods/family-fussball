@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "11. Spieltag",
-  "updated": "29.11.2026 11:14",
+  "updated": "29.11.2026 20:10",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,78 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "kickoff": "Sun 15:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 65,
-      "bank": false,
-      "surprise": {},
-      "form": "SC Freiburg: 2.08 Pkt/Spiel, 1.84:1.05 Tore; RB Leipzig: 2.37 Pkt/Spiel, 3.61:1.37 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.86,
-        "away_xg": 1.61,
-        "home_win": 44.0,
-        "draw": 22.3,
-        "away_win": 33.8,
-        "kicktipp_ev": 1.053
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 2.8,
-        "rain": 0.0,
-        "wind": 1.5
-      }
-    },
-    {
-      "home": "TSG Hoffenheim",
-      "away": "FC Augsburg",
-      "kickoff": "Sun 17:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 65,
-      "bank": false,
-      "surprise": {},
-      "form": "TSG Hoffenheim: 1.46 Pkt/Spiel, 1.40:1.41 Tore; FC Augsburg: 0.84 Pkt/Spiel, 2.02:2.49 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.87,
-        "away_xg": 1.43,
-        "home_win": 48.0,
-        "draw": 22.5,
-        "away_win": 29.5,
-        "kicktipp_ev": 1.145
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": false
-      },
-      "weather": {}
-    },
     {
       "home": "Borussia Dortmund",
       "away": "Bayer 04 Leverkusen",
@@ -566,7 +494,7 @@
         "wind": 11.5
       }
     },
-    "updatedUtc": "2026-11-29T10:14:28.305146+00:00",
+    "updatedUtc": "2026-11-29T19:10:35.677706+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

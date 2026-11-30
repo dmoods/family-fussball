@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
-  "matchday": "11. Spieltag",
-  "updated": "29.11.2026 20:10",
+  "matchday": "12. Spieltag",
+  "updated": "30.11.2026 02:54",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -10,27 +10,27 @@
   ],
   "matches": [
     {
-      "home": "Borussia Dortmund",
-      "away": "Bayer 04 Leverkusen",
-      "kickoff": "Sun 19:30",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "kickoff": "Fri 20:30",
       "prediction": [
         2,
         1
       ],
-      "confidence": 66,
+      "confidence": 70,
       "bank": false,
       "surprise": {},
-      "form": "Borussia Dortmund: 2.27 Pkt/Spiel, 1.46:0.65 Tore; Bayer 04 Leverkusen: 2.02 Pkt/Spiel, 2.30:1.71 Tore.",
+      "form": "FC Bayern München: 1.90 Pkt/Spiel, 2.45:0.96 Tore; SC Paderborn 07: 1.50 Pkt/Spiel, 2.25:1.56 Tore.",
       "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
       "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
       "lineup": "niedrig",
       "model": {
-        "home_xg": 1.81,
-        "away_xg": 1.39,
-        "home_win": 47.3,
-        "draw": 22.9,
-        "away_win": 29.7,
-        "kicktipp_ev": 1.132
+        "home_xg": 2.23,
+        "away_xg": 1.34,
+        "home_win": 57.5,
+        "draw": 20.1,
+        "away_win": 22.5,
+        "kicktipp_ev": 1.337
       },
       "sources": {
         "openLigaDB": true,
@@ -42,10 +42,310 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 3.6,
-        "rain": 0.2,
-        "wind": 11.5
+        "temp": -0.6,
+        "rain": 0.0,
+        "wind": 5.1
       }
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "kickoff": "Sat 15:30",
+      "prediction": [
+        2,
+        1
+      ],
+      "confidence": 73,
+      "bank": false,
+      "surprise": {},
+      "form": "RB Leipzig: 2.09 Pkt/Spiel, 3.23:1.58 Tore; 1. FSV Mainz 05: 1.09 Pkt/Spiel, 1.73:2.42 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 2.68,
+        "away_xg": 1.4,
+        "home_win": 64.4,
+        "draw": 17.3,
+        "away_win": 18.3,
+        "kicktipp_ev": 1.46
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": 1.4,
+        "rain": 0.0,
+        "wind": 4.2
+      }
+    },
+    {
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "kickoff": "Sat 15:30",
+      "prediction": [
+        2,
+        1
+      ],
+      "confidence": 73,
+      "bank": false,
+      "surprise": {},
+      "form": "Bayer 04 Leverkusen: 2.27 Pkt/Spiel, 2.27:1.56 Tore; Borussia Mönchengladbach: 0.65 Pkt/Spiel, 1.47:2.07 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 2.49,
+        "away_xg": 1.21,
+        "home_win": 65.2,
+        "draw": 17.9,
+        "away_win": 16.9,
+        "kicktipp_ev": 1.491
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": 5.3,
+        "rain": 0.0,
+        "wind": 3.5
+      }
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "kickoff": "Sat 15:30",
+      "prediction": [
+        1,
+        0
+      ],
+      "confidence": 71,
+      "bank": false,
+      "surprise": {},
+      "form": "SC Freiburg: 1.82 Pkt/Spiel, 1.62:1.30 Tore; TSG Hoffenheim: 1.09 Pkt/Spiel, 1.11:1.89 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 1.94,
+        "away_xg": 0.98,
+        "home_win": 59.6,
+        "draw": 21.7,
+        "away_win": 18.7,
+        "kicktipp_ev": 1.401
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": 2.5,
+        "rain": 0.0,
+        "wind": 5.4
+      }
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "kickoff": "Sat 15:30",
+      "prediction": [
+        2,
+        1
+      ],
+      "confidence": 65,
+      "bank": false,
+      "surprise": {},
+      "form": "FC Augsburg: 1.20 Pkt/Spiel, 2.36:2.10 Tore; 1. FC Köln: 1.20 Pkt/Spiel, 1.57:0.94 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 1.69,
+        "away_xg": 1.47,
+        "home_win": 42.9,
+        "draw": 23.4,
+        "away_win": 33.7,
+        "kicktipp_ev": 1.036
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": -0.3,
+        "rain": 0.0,
+        "wind": 8.6
+      }
+    },
+    {
+      "home": "1. FC Union Berlin",
+      "away": "Hamburger SV",
+      "kickoff": "Sat 15:30",
+      "prediction": [
+        0,
+        1
+      ],
+      "confidence": 64,
+      "bank": false,
+      "surprise": {},
+      "form": "1. FC Union Berlin: 0.63 Pkt/Spiel, 0.67:2.25 Tore; Hamburger SV: 1.45 Pkt/Spiel, 1.11:1.54 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 1.08,
+        "away_xg": 1.29,
+        "home_win": 30.9,
+        "draw": 27.7,
+        "away_win": 41.4,
+        "kicktipp_ev": 1.07
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": 3.3,
+        "rain": 0.0,
+        "wind": 6.4
+      }
+    },
+    {
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
+      "kickoff": "Sat 18:30",
+      "prediction": [
+        1,
+        2
+      ],
+      "confidence": 64,
+      "bank": false,
+      "surprise": {},
+      "form": "Eintracht Frankfurt: 1.57 Pkt/Spiel, 1.45:1.61 Tore; SV Werder Bremen: 1.83 Pkt/Spiel, 2.40:1.46 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 1.57,
+        "away_xg": 1.77,
+        "home_win": 34.6,
+        "draw": 22.8,
+        "away_win": 42.6,
+        "kicktipp_ev": 1.027
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": -1.3,
+        "rain": 0.0,
+        "wind": 2.9
+      }
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "kickoff": "Sun 15:30",
+      "prediction": [
+        0,
+        1
+      ],
+      "confidence": 68,
+      "bank": false,
+      "surprise": {},
+      "form": "FC Schalke 04: 0.36 Pkt/Spiel, 0.41:2.22 Tore; Borussia Dortmund: 1.83 Pkt/Spiel, 1.26:0.93 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 0.82,
+        "away_xg": 1.43,
+        "home_win": 21.6,
+        "draw": 27.0,
+        "away_win": 51.4,
+        "kicktipp_ev": 1.329
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": true
+      },
+      "weather": {
+        "temp": 1.1,
+        "rain": 0.0,
+        "wind": 0.7
+      }
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "kickoff": "Sun 17:30",
+      "prediction": [
+        0,
+        1
+      ],
+      "confidence": 64,
+      "bank": false,
+      "surprise": {},
+      "form": "SV 07 Elversberg: 0.78 Pkt/Spiel, 1.07:2.31 Tore; VfB Stuttgart: 1.42 Pkt/Spiel, 1.42:1.14 Tore.",
+      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
+      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
+      "lineup": "niedrig",
+      "model": {
+        "home_xg": 1.13,
+        "away_xg": 1.49,
+        "home_win": 28.7,
+        "draw": 25.8,
+        "away_win": 45.5,
+        "kicktipp_ev": 1.128
+      },
+      "sources": {
+        "openLigaDB": true,
+        "apiFootballPrediction": false,
+        "apiFootballOdds": false,
+        "footballDataOdds": false,
+        "apiFootballInjuries": false,
+        "apiFootballLineups": false,
+        "openMeteo": false
+      },
+      "weather": {}
     }
   ],
   "sourceCache": {
@@ -492,9 +792,49 @@
         "temp": 3.6,
         "rain": 0.2,
         "wind": 11.5
+      },
+      "bayern munchen|sc paderborn": {
+        "temp": -0.6,
+        "rain": 0.0,
+        "wind": 5.1
+      },
+      "rb leipzig|mainz 05": {
+        "temp": 1.4,
+        "rain": 0.0,
+        "wind": 4.2
+      },
+      "bayer leverkusen|borussia monchengladbach": {
+        "temp": 5.3,
+        "rain": 0.0,
+        "wind": 3.5
+      },
+      "sc freiburg|tsg hoffenheim": {
+        "temp": 2.5,
+        "rain": 0.0,
+        "wind": 5.4
+      },
+      "fc augsburg|fc koln": {
+        "temp": -0.3,
+        "rain": 0.0,
+        "wind": 8.6
+      },
+      "union berlin|hamburger sv": {
+        "temp": 3.3,
+        "rain": 0.0,
+        "wind": 6.4
+      },
+      "eintracht frankfurt|werder bremen": {
+        "temp": -1.3,
+        "rain": 0.0,
+        "wind": 2.9
+      },
+      "schalke 04|borussia dortmund": {
+        "temp": 1.1,
+        "rain": 0.0,
+        "wind": 0.7
       }
     },
-    "updatedUtc": "2026-11-29T19:10:35.677706+00:00",
+    "updatedUtc": "2026-11-30T01:54:11.037757+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

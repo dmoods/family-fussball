@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T11:15:44Z",
+  "updated": "2026-12-05T10:31:10Z",
   "coveredWeeks": [
     "2026-W35",
     "2026-W36",
@@ -15,7 +15,10 @@
     "2026-W46",
     "2026-W47",
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50",
+    "2026-W52",
+    "2026-W53"
   ],
   "events": [
     {
@@ -656,6 +659,72 @@
       "location": "Am Plänterwald 17 (Zugang Erwin-Bennewitz-Weg), 12435 Berlin (TZPW)",
       "maps": "https://maps.apple.com/?q=Am%20Pl%C3%A4nterwald%2017%2C%2012435%20Berlin",
       "source": "union-mail"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:15",
+      "endTime": "18:45",
+      "child": "Alicia",
+      "type": "Training",
+      "title": "Hallentraining U13w FCU – Hallenschuhe mitbringen",
+      "location": "Hämmerlingstraße 88, 12555 Berlin (Halle)",
+      "maps": "https://maps.apple.com/?q=H%C3%A4mmerlingstra%C3%9Fe%2088%2C%2012555%20Berlin",
+      "source": "union-mail"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "17:30",
+      "endTime": "19:00",
+      "child": "Alicia",
+      "type": "Training",
+      "title": "Training U13w FCU",
+      "location": "Am Plänterwald 17 (Zugang Erwin-Bennewitz-Weg), 12435 Berlin (TZPW)",
+      "maps": "https://maps.apple.com/?q=Am%20Pl%C3%A4nterwald%2017%2C%2012435%20Berlin",
+      "source": "union-mail"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "18:00",
+      "endTime": "19:30",
+      "child": "Alicia",
+      "type": "Training",
+      "title": "Training U13w FCU",
+      "location": "Am Plänterwald 17 (Zugang Erwin-Bennewitz-Weg), 12435 Berlin (TZPW)",
+      "maps": "https://maps.apple.com/?q=Am%20Pl%C3%A4nterwald%2017%2C%2012435%20Berlin",
+      "source": "union-mail"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "11:30",
+      "endTime": "ca. 13:00",
+      "meetTime": "10:30",
+      "child": "Alicia",
+      "type": "Punktspiel",
+      "title": "Punktspiel U13w FCU vs. FC Internationale Berlin II – Kader wird bekanntgegeben",
+      "location": "Vorarlberger Damm 38, 12157 Berlin",
+      "maps": "https://maps.apple.com/?q=Vorarlberger%20Damm%2038%2C%2012157%20Berlin",
+      "source": "union-mail"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "child": "Alicia",
+      "type": "Training",
+      "title": "Letztes Training vor der Winterpause – Uhrzeit und Ort folgen",
+      "location": "",
+      "source": "union-mail"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "",
+      "child": "Alicia",
+      "type": "Training",
+      "title": "Erstes Training nach der Winterpause – Uhrzeit und Ort folgen",
+      "location": "",
+      "source": "union-mail"
     }
+  ],
+  "processedMessageIds": [
+    "<FR3P281MB21882D790F8C6E0A7A67FAB7EA4A2@FR3P281MB2188.DEUP281.PROD.OUTLOOK.COM>"
   ]
 }

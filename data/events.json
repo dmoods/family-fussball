@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:04:20+00:00",
+  "updated": "2026-12-06T15:04:49+00:00",
   "games": [
     {
       "date": "2026-09-19",
@@ -54,15 +54,6 @@
       "title": "SV Empor Berlin U10",
       "location": "Cantianstr. 24, 10437 Berlin",
       "maps": "https://maps.apple.com/?q=Cantianstr.%2024%2C%2010437%20Berlin"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "10:00",
-      "child": "Alicia",
-      "type": "Spiel",
-      "title": "Berliner SC II",
-      "location": "Am Plänterwald 17, 12435 Berlin",
-      "maps": "https://maps.apple.com/?q=Am%20Pl%C3%A4nterwald%2017%2C%2012435%20Berlin"
     },
     {
       "date": "2026-12-13",
@@ -144,6 +135,15 @@
       "title": "Türkiyemspor Berlin 1978 II",
       "location": "Am Plänterwald 17, 12435 Berlin",
       "maps": "https://maps.apple.com/?q=Am%20Pl%C3%A4nterwald%2017%2C%2012435%20Berlin"
+    },
+    {
+      "date": "2027-05-29",
+      "time": "09:30",
+      "child": "Alicia",
+      "type": "Spiel",
+      "title": "NFC Rot-Weiß II",
+      "location": "Maybachufer 32, 12047 Berlin",
+      "maps": "https://maps.apple.com/?q=Maybachufer%2032%2C%2012047%20Berlin"
     }
   ],
   "status": "fallback",

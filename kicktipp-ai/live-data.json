@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "13. Spieltag",
-  "updated": "09.12.2026 01:04",
+  "updated": "09.12.2026 12:10",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -42,9 +42,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 1.1,
+        "temp": 2.2,
         "rain": 0.0,
-        "wind": 12.3
+        "wind": 12.8
       }
     },
     {
@@ -80,9 +80,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 3.7,
-        "rain": 0.3,
-        "wind": 12.3
+        "temp": 4.8,
+        "rain": 0.1,
+        "wind": 14.7
       }
     },
     {
@@ -118,9 +118,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 4.1,
+        "temp": 4.6,
         "rain": 0.0,
-        "wind": 3.5
+        "wind": 11.6
       }
     },
     {
@@ -156,9 +156,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 4.9,
-        "rain": 0.2,
-        "wind": 10.6
+        "temp": 5.1,
+        "rain": 0.0,
+        "wind": 14.6
       }
     },
     {
@@ -194,9 +194,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 2.1,
-        "rain": 0.0,
-        "wind": 2.4
+        "temp": 4.5,
+        "rain": 0.4,
+        "wind": 14.4
       }
     },
     {
@@ -232,9 +232,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 3.9,
+        "temp": 2.5,
         "rain": 0.0,
-        "wind": 13.7
+        "wind": 12.8
       }
     },
     {
@@ -270,9 +270,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 4.8,
-        "rain": 0.1,
-        "wind": 4.0
+        "temp": 7.4,
+        "rain": 0.0,
+        "wind": 8.4
       }
     },
     {
@@ -342,9 +342,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 0.3,
+        "temp": 6.9,
         "rain": 0.0,
-        "wind": 12.5
+        "wind": 19.5
       }
     }
   ],
@@ -834,47 +834,47 @@
         "wind": 9.4
       },
       "hamburger sv|schalke 04": {
-        "temp": 1.1,
+        "temp": 2.2,
         "rain": 0.0,
-        "wind": 12.3
+        "wind": 12.8
       },
       "borussia dortmund|fc augsburg": {
-        "temp": 3.7,
-        "rain": 0.3,
-        "wind": 12.3
-      },
-      "vfb stuttgart|union berlin": {
-        "temp": 4.1,
-        "rain": 0.0,
-        "wind": 3.5
-      },
-      "fc koln|rb leipzig": {
-        "temp": 4.9,
-        "rain": 0.2,
-        "wind": 10.6
-      },
-      "sc paderborn|sv 07 elversberg": {
-        "temp": 2.1,
-        "rain": 0.0,
-        "wind": 2.4
-      },
-      "borussia monchengladbach|eintracht frankfurt": {
-        "temp": 3.9,
-        "rain": 0.0,
-        "wind": 13.7
-      },
-      "mainz 05|sc freiburg": {
         "temp": 4.8,
         "rain": 0.1,
-        "wind": 4.0
+        "wind": 14.7
+      },
+      "vfb stuttgart|union berlin": {
+        "temp": 4.6,
+        "rain": 0.0,
+        "wind": 11.6
+      },
+      "fc koln|rb leipzig": {
+        "temp": 5.1,
+        "rain": 0.0,
+        "wind": 14.6
+      },
+      "sc paderborn|sv 07 elversberg": {
+        "temp": 4.5,
+        "rain": 0.4,
+        "wind": 14.4
+      },
+      "borussia monchengladbach|eintracht frankfurt": {
+        "temp": 2.5,
+        "rain": 0.0,
+        "wind": 12.8
+      },
+      "mainz 05|sc freiburg": {
+        "temp": 7.4,
+        "rain": 0.0,
+        "wind": 8.4
       },
       "werder bremen|bayer leverkusen": {
-        "temp": 0.3,
+        "temp": 6.9,
         "rain": 0.0,
-        "wind": 12.5
+        "wind": 19.5
       }
     },
-    "updatedUtc": "2026-12-09T00:04:06.038187+00:00",
+    "updatedUtc": "2026-12-09T11:10:12.447154+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,
@@ -1370,6 +1370,51 @@
         "H": 0.4482471780311122,
         "D": 0.23944047034650773,
         "A": 0.31231235162238
+      },
+      "bayern munchen|paderborn": {
+        "H": 0.8277011093118838,
+        "D": 0.10138218294156237,
+        "A": 0.07091670774655388
+      },
+      "augsburg|fc koln": {
+        "H": 0.4702742144337336,
+        "D": 0.23827892991595645,
+        "A": 0.29144685565031
+      },
+      "freiburg|hoffenheim": {
+        "H": 0.5153113698072849,
+        "D": 0.23977856146325638,
+        "A": 0.24491006872945884
+      },
+      "leverkusen|m gladbach": {
+        "H": 0.7342276427387753,
+        "D": 0.1493883866644883,
+        "A": 0.11638397059673634
+      },
+      "rb leipzig|mainz": {
+        "H": 0.6227376785285013,
+        "D": 0.19357690652070192,
+        "A": 0.18368541495079693
+      },
+      "union berlin|hamburg": {
+        "H": 0.385285646407985,
+        "D": 0.2785713679134854,
+        "A": 0.3361429856785296
+      },
+      "ein frankfurt|werder bremen": {
+        "H": 0.46259517211770573,
+        "D": 0.24416115634312255,
+        "A": 0.29324367153917175
+      },
+      "schalke 04|dortmund": {
+        "H": 0.19312980213896994,
+        "D": 0.2224187533171622,
+        "A": 0.5844514445438679
+      },
+      "elversberg|stuttgart": {
+        "H": 0.26620278407297165,
+        "D": 0.2214950663455754,
+        "A": 0.5123021495814529
       }
     }
   }

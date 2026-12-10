@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:52:13+01:00",
+  "updated": "2026-12-10T13:45:00+01:00",
   "events": [
     {
       "date": "2026-12-10",
@@ -9,6 +9,18 @@
       "title": "✅ Training Oschatzer",
       "location": "Oschatzer Ring 16, 12627 Berlin, Deutschland",
       "maps": "https://maps.apple.com/?q=Oschatzer%20Ring%2016%2C%2012627%20Berlin%2C%20Deutschland",
+      "source": "myteam"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "09:00",
+      "endTime": "15:30",
+      "meetTime": "08:30",
+      "child": "Luis",
+      "type": "Turnier",
+      "title": "✅ BWMW Wintercup",
+      "location": "Siemens Gymnasium, Allee der Kosmonauten 134, 12683 Berlin",
+      "maps": "https://maps.apple.com/?q=Allee%20der%20Kosmonauten%20134%2C%2012683%20Berlin",
       "source": "myteam"
     },
     {

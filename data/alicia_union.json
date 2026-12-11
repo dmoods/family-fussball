@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:31:10Z",
+  "updated": "2026-12-11T13:27:00+01:00",
   "coveredWeeks": [
     "2026-W35",
     "2026-W36",
@@ -17,6 +17,7 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
+    "2026-W51",
     "2026-W52",
     "2026-W53"
   ],
@@ -706,12 +707,25 @@
       "source": "union-mail"
     },
     {
+      "date": "2026-12-15",
+      "time": "17:00",
+      "endTime": "20:00",
+      "child": "Alicia",
+      "type": "Teamveranstaltung",
+      "title": "Gemeinsames Kicken & Weihnachtsfeier (Eltern willkommen, Hallenschuhe)",
+      "location": "Hämmerlingstraße 88, 12555 Berlin (Halle)",
+      "maps": "https://maps.apple.com/?q=H%C3%A4mmerlingstra%C3%9Fe%2088%2C%2012555%20Berlin",
+      "source": "union-mail"
+    },
+    {
       "date": "2026-12-18",
-      "time": "",
+      "time": "18:00",
+      "endTime": "19:30",
       "child": "Alicia",
       "type": "Training",
-      "title": "Letztes Training vor der Winterpause – Uhrzeit und Ort folgen",
-      "location": "",
+      "title": "Letztes Training vor der Winterpause",
+      "location": "Bruno-Bürgel-Weg 63, 12439 Berlin (TZO)",
+      "maps": "https://maps.apple.com/?q=Bruno-B%C3%BCrgel-Weg%2063%2C%2012439%20Berlin",
       "source": "union-mail"
     },
     {
@@ -725,6 +739,7 @@
     }
   ],
   "processedMessageIds": [
-    "<FR3P281MB21882D790F8C6E0A7A67FAB7EA4A2@FR3P281MB2188.DEUP281.PROD.OUTLOOK.COM>"
+    "<FR3P281MB21882D790F8C6E0A7A67FAB7EA4A2@FR3P281MB2188.DEUP281.PROD.OUTLOOK.COM>",
+    "AQMkADAwATY3ZmYAZS1hMDY3LTEyOGMtMDACLTAwCgBGAAADaigmJgBSqZ5FlB95Y64YZM4HAIkfTSto00dJoHCOnIIVGwUAAAIBDAAAAIkfTSto00dJoHCOnIIVGwUACbo3DK0AAAA="
   ]
 }

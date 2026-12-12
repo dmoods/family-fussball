@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "13. Spieltag",
-  "updated": "11.12.2026 10:08",
+  "updated": "12.12.2026 04:16",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,44 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "kickoff": "Fri 20:30",
-      "prediction": [
-        1,
-        0
-      ],
-      "confidence": 71,
-      "bank": false,
-      "surprise": {},
-      "form": "Hamburger SV: 1.60 Pkt/Spiel, 1.20:1.49 Tore; FC Schalke 04: 0.25 Pkt/Spiel, 0.37:2.18 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.7,
-        "away_xg": 0.77,
-        "home_win": 59.6,
-        "draw": 23.7,
-        "away_win": 16.7,
-        "kicktipp_ev": 1.479
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 1.2,
-        "rain": 0.0,
-        "wind": 11.6
-      }
-    },
     {
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
@@ -874,7 +836,7 @@
         "wind": 11.5
       }
     },
-    "updatedUtc": "2026-12-11T09:08:18.810456+00:00",
+    "updatedUtc": "2026-12-12T03:16:54.004972+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

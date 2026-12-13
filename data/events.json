@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:27:25+00:00",
+  "updated": "2026-12-13T20:47:14+00:00",
   "games": [
     {
       "date": "2026-09-19",
@@ -56,8 +56,8 @@
       "maps": "https://maps.apple.com/?q=Cantianstr.%2024%2C%2010437%20Berlin"
     },
     {
-      "date": "2026-12-13",
-      "time": "11:30",
+      "date": "2026-12-20",
+      "time": "12:00",
       "child": "Alicia",
       "type": "Spiel",
       "title": "FC Internationale Berlin II",

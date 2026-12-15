@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T21:47:14+01:00",
+  "updated": "2026-12-15T01:15:43+01:00",
   "events": [
     {
       "date": "2026-12-15",
       "time": "17:00–18:45",
       "child": "Luis",
       "type": "Training",
-      "title": "✅ Training Wernerstraße (Halle)",
+      "title": "⛔️ Training Wernerstraße (Halle)",
       "location": "Wernerstraße 48, 12619 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
       "maps": "https://maps.apple.com/?q=Wernerstra%C3%9Fe%2048%2C%2012619%20Berlin-Bezirk%20Marzahn-Hellersdorf%2C%20Deutschland",
       "source": "myteam"
@@ -153,6 +153,16 @@
     },
     {
       "date": "2027-04-06",
+      "time": "17:00–18:45",
+      "child": "Luis",
+      "type": "Training",
+      "title": "⁉️️ Training Wernerstraße (Halle)",
+      "location": "Wernerstraße 48, 12619 Berlin-Bezirk Marzahn-Hellersdorf, Deutschland",
+      "maps": "https://maps.apple.com/?q=Wernerstra%C3%9Fe%2048%2C%2012619%20Berlin-Bezirk%20Marzahn-Hellersdorf%2C%20Deutschland",
+      "source": "myteam"
+    },
+    {
+      "date": "2027-04-13",
       "time": "17:00–18:45",
       "child": "Luis",
       "type": "Training",

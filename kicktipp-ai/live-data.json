@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "14. Spieltag",
-  "updated": "19.12.2026 13:00",
+  "updated": "19.12.2026 17:56",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,154 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 69,
-      "bank": false,
-      "surprise": {},
-      "form": "Bayer 04 Leverkusen: 2.41 Pkt/Spiel, 2.40:1.20 Tore; Eintracht Frankfurt: 1.85 Pkt/Spiel, 1.70:1.22 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 2.09,
-        "away_xg": 1.32,
-        "home_win": 55.1,
-        "draw": 21.0,
-        "away_win": 23.8,
-        "kicktipp_ev": 1.293
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 6.9,
-        "rain": 0.7,
-        "wind": 21.7
-      }
-    },
-    {
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 69,
-      "bank": false,
-      "surprise": {},
-      "form": "FC Augsburg: 1.38 Pkt/Spiel, 2.30:2.05 Tore; SC Paderborn 07: 1.01 Pkt/Spiel, 1.81:1.91 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 2.32,
-        "away_xg": 1.6,
-        "home_win": 53.9,
-        "draw": 19.8,
-        "away_win": 26.3,
-        "kicktipp_ev": 1.249
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 7.7,
-        "rain": 0.1,
-        "wind": 3.6
-      }
-    },
-    {
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Köln",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        1,
-        2
-      ],
-      "confidence": 65,
-      "bank": false,
-      "surprise": {},
-      "form": "1. FSV Mainz 05: 1.15 Pkt/Spiel, 1.55:2.31 Tore; 1. FC Köln: 1.27 Pkt/Spiel, 1.76:1.04 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.4,
-        "away_xg": 1.66,
-        "home_win": 32.3,
-        "draw": 23.8,
-        "away_win": 43.9,
-        "kicktipp_ev": 1.059
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 8.0,
-        "rain": 0.0,
-        "wind": 9.1
-      }
-    },
-    {
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
-      "kickoff": "Sat 15:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 70,
-      "bank": false,
-      "surprise": {},
-      "form": "SV 07 Elversberg: 1.56 Pkt/Spiel, 2.35:2.29 Tore; Hamburger SV: 1.22 Pkt/Spiel, 1.02:1.71 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 2.27,
-        "away_xg": 1.21,
-        "home_win": 61.2,
-        "draw": 19.5,
-        "away_win": 19.3,
-        "kicktipp_ev": 1.416
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": false
-      },
-      "weather": {}
-    },
     {
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
@@ -190,9 +42,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 8.3,
-        "rain": 0.2,
-        "wind": 8.1
+        "temp": 7.9,
+        "rain": 0.0,
+        "wind": 10.1
       }
     },
     {
@@ -228,9 +80,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 8.1,
-        "rain": 1.2,
-        "wind": 3.9
+        "temp": 10.6,
+        "rain": 0.0,
+        "wind": 5.9
       }
     },
     {
@@ -266,9 +118,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 6.4,
-        "rain": 0.1,
-        "wind": 10.1
+        "temp": 5.3,
+        "rain": 0.0,
+        "wind": 2.8
       }
     },
     {
@@ -304,9 +156,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 4.8,
+        "temp": 9.7,
         "rain": 0.0,
-        "wind": 4.7
+        "wind": 9.7
       }
     }
   ],
@@ -856,27 +708,27 @@
         "wind": 9.1
       },
       "rb leipzig|borussia dortmund": {
-        "temp": 8.3,
-        "rain": 0.2,
-        "wind": 8.1
-      },
-      "sc freiburg|vfb stuttgart": {
-        "temp": 8.1,
-        "rain": 1.2,
-        "wind": 3.9
-      },
-      "union berlin|tsg hoffenheim": {
-        "temp": 6.4,
-        "rain": 0.1,
+        "temp": 7.9,
+        "rain": 0.0,
         "wind": 10.1
       },
-      "schalke 04|borussia monchengladbach": {
-        "temp": 4.8,
+      "sc freiburg|vfb stuttgart": {
+        "temp": 10.6,
         "rain": 0.0,
-        "wind": 4.7
+        "wind": 5.9
+      },
+      "union berlin|tsg hoffenheim": {
+        "temp": 5.3,
+        "rain": 0.0,
+        "wind": 2.8
+      },
+      "schalke 04|borussia monchengladbach": {
+        "temp": 9.7,
+        "rain": 0.0,
+        "wind": 9.7
       }
     },
-    "updatedUtc": "2026-12-19T12:00:03.304858+00:00",
+    "updatedUtc": "2026-12-19T16:56:29.853454+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

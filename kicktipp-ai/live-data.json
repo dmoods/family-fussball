@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "14. Spieltag",
-  "updated": "18.12.2026 22:05",
+  "updated": "19.12.2026 01:26",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,44 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "FC Bayern München",
-      "away": "SV Werder Bremen",
-      "kickoff": "Fri 20:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 68,
-      "bank": false,
-      "surprise": {},
-      "form": "FC Bayern München: 1.73 Pkt/Spiel, 1.69:1.15 Tore; SV Werder Bremen: 1.21 Pkt/Spiel, 1.76:1.73 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.91,
-        "away_xg": 1.24,
-        "home_win": 52.8,
-        "draw": 22.3,
-        "away_win": 24.9,
-        "kicktipp_ev": 1.25
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 3.8,
-        "rain": 0.0,
-        "wind": 1.4
-      }
-    },
     {
       "home": "Bayer 04 Leverkusen",
       "away": "Eintracht Frankfurt",
@@ -914,7 +876,7 @@
         "wind": 4.7
       }
     },
-    "updatedUtc": "2026-12-18T21:05:23.955398+00:00",
+    "updatedUtc": "2026-12-19T00:26:01.411950+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

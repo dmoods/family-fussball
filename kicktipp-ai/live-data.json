@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "14. Spieltag",
-  "updated": "20.12.2026 11:45",
+  "updated": "20.12.2026 17:04",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -42,9 +42,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 10.6,
+        "temp": 10.3,
         "rain": 0.0,
-        "wind": 5.9
+        "wind": 5.6
       }
     },
     {
@@ -80,9 +80,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 5.3,
+        "temp": 4.6,
         "rain": 0.0,
-        "wind": 2.8
+        "wind": 3.3
       }
     },
     {
@@ -118,9 +118,9 @@
         "openMeteo": true
       },
       "weather": {
-        "temp": 9.7,
+        "temp": 8.6,
         "rain": 0.0,
-        "wind": 9.7
+        "wind": 6.1
       }
     }
   ],
@@ -675,22 +675,22 @@
         "wind": 10.1
       },
       "sc freiburg|vfb stuttgart": {
-        "temp": 10.6,
+        "temp": 10.3,
         "rain": 0.0,
-        "wind": 5.9
+        "wind": 5.6
       },
       "union berlin|tsg hoffenheim": {
-        "temp": 5.3,
+        "temp": 4.6,
         "rain": 0.0,
-        "wind": 2.8
+        "wind": 3.3
       },
       "schalke 04|borussia monchengladbach": {
-        "temp": 9.7,
+        "temp": 8.6,
         "rain": 0.0,
-        "wind": 9.7
+        "wind": 6.1
       }
     },
-    "updatedUtc": "2026-12-20T10:45:02.168973+00:00",
+    "updatedUtc": "2026-12-20T16:04:57.417040+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

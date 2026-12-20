@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "14. Spieltag",
-  "updated": "20.12.2026 17:04",
+  "updated": "20.12.2026 20:59",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -9,82 +9,6 @@
     "openMeteo"
   ],
   "matches": [
-    {
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "kickoff": "Sun 15:30",
-      "prediction": [
-        2,
-        1
-      ],
-      "confidence": 70,
-      "bank": false,
-      "surprise": {},
-      "form": "SC Freiburg: 1.87 Pkt/Spiel, 1.88:1.17 Tore; VfB Stuttgart: 1.45 Pkt/Spiel, 1.66:1.81 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 2.08,
-        "away_xg": 1.24,
-        "home_win": 56.6,
-        "draw": 21.0,
-        "away_win": 22.4,
-        "kicktipp_ev": 1.326
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 10.3,
-        "rain": 0.0,
-        "wind": 5.6
-      }
-    },
-    {
-      "home": "1. FC Union Berlin",
-      "away": "TSG Hoffenheim",
-      "kickoff": "Sun 17:30",
-      "prediction": [
-        0,
-        1
-      ],
-      "confidence": 66,
-      "bank": false,
-      "surprise": {},
-      "form": "1. FC Union Berlin: 0.28 Pkt/Spiel, 0.80:2.02 Tore; TSG Hoffenheim: 1.56 Pkt/Spiel, 1.36:1.44 Tore.",
-      "injuries": "Keine verlässlichen aktuellen Ausfälle aus API-Football gemeldet",
-      "suspensions": "Ausfälle/Sperren werden berücksichtigt, soweit API-Football sie meldet.",
-      "lineup": "niedrig",
-      "model": {
-        "home_xg": 1.0,
-        "away_xg": 1.4,
-        "home_win": 26.9,
-        "draw": 26.9,
-        "away_win": 46.2,
-        "kicktipp_ev": 1.178
-      },
-      "sources": {
-        "openLigaDB": true,
-        "apiFootballPrediction": false,
-        "apiFootballOdds": false,
-        "footballDataOdds": false,
-        "apiFootballInjuries": false,
-        "apiFootballLineups": false,
-        "openMeteo": true
-      },
-      "weather": {
-        "temp": 4.6,
-        "rain": 0.0,
-        "wind": 3.3
-      }
-    },
     {
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
@@ -690,7 +614,7 @@
         "wind": 6.1
       }
     },
-    "updatedUtc": "2026-12-20T16:04:57.417040+00:00",
+    "updatedUtc": "2026-12-20T19:59:23.345141+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

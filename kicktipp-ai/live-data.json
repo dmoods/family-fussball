@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "15. Spieltag",
-  "updated": "23.12.2026 22:16",
+  "updated": "24.12.2026 03:29",
   "alert": "Multi-Source-Analyse · Datenqualität 54% · 1 aktive Quellen/Signale.",
   "dataQuality": 54,
   "activeSources": [
@@ -881,7 +881,7 @@
         "wind": 6.1
       }
     },
-    "updatedUtc": "2026-12-23T21:16:17.249931+00:00",
+    "updatedUtc": "2026-12-24T02:29:32.192133+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

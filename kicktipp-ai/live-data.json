@@ -1,11 +1,12 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "15. Spieltag",
-  "updated": "31.12.2026 19:38",
-  "alert": "Multi-Source-Analyse · Datenqualität 54% · 1 aktive Quellen/Signale.",
-  "dataQuality": 54,
+  "updated": "01.01.2027 01:22",
+  "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
+  "dataQuality": 63,
   "activeSources": [
-    "openLigaDB"
+    "openLigaDB",
+    "openMeteo"
   ],
   "matches": [
     {
@@ -16,7 +17,7 @@
         2,
         1
       ],
-      "confidence": 68,
+      "confidence": 69,
       "bank": false,
       "surprise": {},
       "form": "Borussia Dortmund: 1.91 Pkt/Spiel, 1.49:1.21 Tore; 1. FSV Mainz 05: 0.99 Pkt/Spiel, 1.67:2.43 Tore.",
@@ -38,9 +39,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 0.5,
+        "rain": 0.8,
+        "wind": 15.4
+      }
     },
     {
       "home": "VfB Stuttgart",
@@ -879,9 +884,14 @@
         "temp": 8.6,
         "rain": 0.0,
         "wind": 6.1
+      },
+      "borussia dortmund|mainz 05": {
+        "temp": 0.5,
+        "rain": 0.8,
+        "wind": 15.4
       }
     },
-    "updatedUtc": "2026-12-31T18:38:58.383339+00:00",
+    "updatedUtc": "2027-01-01T00:22:09.674601+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,

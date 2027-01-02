@@ -1,7 +1,7 @@
 {
   "season": "Bundesliga 2026/27",
   "matchday": "15. Spieltag",
-  "updated": "02.01.2027 00:30",
+  "updated": "02.01.2027 06:56",
   "alert": "Multi-Source-Analyse · Datenqualität 63% · 2 aktive Quellen/Signale.",
   "dataQuality": 63,
   "activeSources": [
@@ -55,7 +55,7 @@
         1,
         2
       ],
-      "confidence": 62,
+      "confidence": 63,
       "bank": false,
       "surprise": {},
       "form": "VfB Stuttgart: 1.31 Pkt/Spiel, 1.68:1.91 Tore; FC Augsburg: 1.77 Pkt/Spiel, 2.37:1.88 Tore.",
@@ -77,9 +77,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 0.5,
+        "rain": 0.0,
+        "wind": 16.9
+      }
     },
     {
       "home": "TSG Hoffenheim",
@@ -123,7 +127,7 @@
         2,
         1
       ],
-      "confidence": 68,
+      "confidence": 69,
       "bank": false,
       "surprise": {},
       "form": "Eintracht Frankfurt: 1.45 Pkt/Spiel, 1.63:1.79 Tore; FC Schalke 04: 1.19 Pkt/Spiel, 1.05:1.90 Tore.",
@@ -145,9 +149,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 2.3,
+        "rain": 0.0,
+        "wind": 14.8
+      }
     },
     {
       "home": "1. FC Köln",
@@ -157,7 +165,7 @@
         2,
         1
       ],
-      "confidence": 63,
+      "confidence": 64,
       "bank": false,
       "surprise": {},
       "form": "1. FC Köln: 1.32 Pkt/Spiel, 1.93:1.21 Tore; SC Freiburg: 2.20 Pkt/Spiel, 1.97:1.08 Tore.",
@@ -179,9 +187,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 3.1,
+        "rain": 0.0,
+        "wind": 19.7
+      }
     },
     {
       "home": "SC Paderborn 07",
@@ -191,7 +203,7 @@
         1,
         2
       ],
-      "confidence": 63,
+      "confidence": 65,
       "bank": false,
       "surprise": {},
       "form": "SC Paderborn 07: 0.84 Pkt/Spiel, 1.82:2.09 Tore; RB Leipzig: 1.85 Pkt/Spiel, 2.53:1.63 Tore.",
@@ -213,9 +225,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 0.8,
+        "rain": 0.0,
+        "wind": 19.1
+      }
     },
     {
       "home": "Borussia Mönchengladbach",
@@ -225,7 +241,7 @@
         0,
         1
       ],
-      "confidence": 63,
+      "confidence": 65,
       "bank": false,
       "surprise": {},
       "form": "Borussia Mönchengladbach: 0.63 Pkt/Spiel, 1.37:2.07 Tore; FC Bayern München: 1.85 Pkt/Spiel, 1.41:0.96 Tore.",
@@ -247,9 +263,13 @@
         "footballDataOdds": false,
         "apiFootballInjuries": false,
         "apiFootballLineups": false,
-        "openMeteo": false
+        "openMeteo": true
       },
-      "weather": {}
+      "weather": {
+        "temp": 2.7,
+        "rain": 0.0,
+        "wind": 16.2
+      }
     },
     {
       "home": "SV Werder Bremen",
@@ -889,9 +909,34 @@
         "temp": 0.9,
         "rain": 0.3,
         "wind": 11.8
+      },
+      "vfb stuttgart|fc augsburg": {
+        "temp": 0.5,
+        "rain": 0.0,
+        "wind": 16.9
+      },
+      "eintracht frankfurt|schalke 04": {
+        "temp": 2.3,
+        "rain": 0.0,
+        "wind": 14.8
+      },
+      "fc koln|sc freiburg": {
+        "temp": 3.1,
+        "rain": 0.0,
+        "wind": 19.7
+      },
+      "sc paderborn|rb leipzig": {
+        "temp": 0.8,
+        "rain": 0.0,
+        "wind": 19.1
+      },
+      "borussia monchengladbach|bayern munchen": {
+        "temp": 2.7,
+        "rain": 0.0,
+        "wind": 16.2
       }
     },
-    "updatedUtc": "2027-01-01T23:30:03.283979+00:00",
+    "updatedUtc": "2027-01-02T05:56:05.789558+00:00",
     "fd": {
       "bayern munchen|stuttgart": {
         "H": 0.7823666698586241,
